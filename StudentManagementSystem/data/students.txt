@@ -1,0 +1,3 @@
+STU1001|Rahul|Sharma|22|rahul@example.com|Computer Science|9876543210|2026-10-31
+STU1002|Priya|Verma|25|updated@example.com|Data Science|9876543211|2026-10-31
+STU6001|Robert|Green|19|bob@test.com|Chemistry|9998887776|2026-05-10
