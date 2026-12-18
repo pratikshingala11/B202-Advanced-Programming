@@ -202,7 +202,7 @@ The following software must be available before running the project:
 Clone the repository using Git:
 
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/pratikshingala11/B202-Advanced-Programming.git>
 ```
 
 Navigate to the project directory:
