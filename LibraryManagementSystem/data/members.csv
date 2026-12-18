@@ -1,0 +1,3 @@
+memberId,name,email,memberType
+M001,Alice Smith,alice@library.com,STUDENT
+M002,David Brown,david@library.com,STAFF
